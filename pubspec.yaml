@@ -1,0 +1,56 @@
+name: skillforge
+description: "MySkillTree 技能熔炉 - 离线优先的个人技能成长管理APP"
+publish_to: 'none'
+version: 0.9.0+9
+
+environment:
+  sdk: ^3.13.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # 状态管理
+  flutter_riverpod: ^2.6.1
+  # 数据库（ObjectBox）
+  objectbox: 5.3.2
+  objectbox_flutter_libs: 5.3.2
+  # 辅助存储
+  shared_preferences: ^2.5.3
+  path_provider: ^2.1.5
+  # 网络（AI）
+  dio: ^5.7.0
+  connectivity_plus: ^6.1.2
+  # i18n
+  intl: ^0.20.2
+  # 本地通知
+  flutter_local_notifications: ^18.0.1
+  # 截图分享
+  screenshot: ^3.0.0
+  gal: ^2.3.2
+  share_plus: ^10.1.4
+  # 文件选择
+  file_picker: ^8.1.7
+  # UI 辅助动画
+  flutter_animate: ^4.5.2
+  # UUID 生成
+  uuid: ^4.5.1
+  # 打开外部链接（系统浏览器）
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.13
+  objectbox_generator: 5.3.2
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/data/
+    - assets/about.md
+    - assets/about/

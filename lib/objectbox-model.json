@@ -1,0 +1,427 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:6431588941475898308",
+      "lastPropertyId": "12:3562504696745031621",
+      "name": "Achievement",
+      "properties": [
+        {
+          "id": "1:7694030588148919184",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:6036853336434720402",
+          "name": "achievementId",
+          "indexId": "1:6750421730083863630",
+          "type": 9,
+          "flags": 2080
+        },
+        {
+          "id": "3:8989217733520599320",
+          "name": "type",
+          "indexId": "2:8504331833676535827",
+          "type": 9,
+          "flags": 2048
+        },
+        {
+          "id": "4:4433068104189209262",
+          "name": "titleKey",
+          "type": 9
+        },
+        {
+          "id": "5:8613451578388879394",
+          "name": "descKey",
+          "type": 9
+        },
+        {
+          "id": "6:7845226423206659934",
+          "name": "icon",
+          "type": 9
+        },
+        {
+          "id": "7:5402539373150780718",
+          "name": "target",
+          "type": 6
+        },
+        {
+          "id": "8:8368605369165994373",
+          "name": "progress",
+          "type": 8
+        },
+        {
+          "id": "9:4178244721318408127",
+          "name": "isUnlocked",
+          "type": 1
+        },
+        {
+          "id": "10:1642583209494162928",
+          "name": "unlockedAt",
+          "type": 6
+        },
+        {
+          "id": "11:2847384912981985245",
+          "name": "configJson",
+          "type": 9
+        },
+        {
+          "id": "12:3562504696745031621",
+          "name": "currentValue",
+          "type": 6
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "2:1308860622574607624",
+      "lastPropertyId": "8:230287326125305211",
+      "name": "DailyLog",
+      "properties": [
+        {
+          "id": "1:6461153158653643696",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:6885185222218801828",
+          "name": "dateKey",
+          "indexId": "3:3566661682276753675",
+          "type": 6,
+          "flags": 40
+        },
+        {
+          "id": "3:4143193253608490512",
+          "name": "pomodoroCount",
+          "type": 6
+        },
+        {
+          "id": "4:4547966958830136813",
+          "name": "totalFocusMinutes",
+          "type": 6
+        },
+        {
+          "id": "5:7450843643479702072",
+          "name": "litCount",
+          "type": 6
+        },
+        {
+          "id": "6:1655218774525724244",
+          "name": "skillChanges",
+          "type": 9
+        },
+        {
+          "id": "7:6519333379433441805",
+          "name": "unlockedAchievements",
+          "type": 6
+        },
+        {
+          "id": "8:230287326125305211",
+          "name": "updatedAt",
+          "type": 6
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "3:3218530564869200791",
+      "lastPropertyId": "10:7720765987493086546",
+      "name": "PomodoroRecord",
+      "properties": [
+        {
+          "id": "1:1082463179559834331",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:6589835069518332113",
+          "name": "skillNodeId",
+          "indexId": "4:2641800144044432405",
+          "type": 9,
+          "flags": 2048
+        },
+        {
+          "id": "3:3193873087529177624",
+          "name": "skillName",
+          "type": 9
+        },
+        {
+          "id": "4:4811309737023415267",
+          "name": "focusMinutes",
+          "type": 6
+        },
+        {
+          "id": "5:4935795077872218409",
+          "name": "breakMinutes",
+          "type": 6
+        },
+        {
+          "id": "6:6297420217794517757",
+          "name": "startTime",
+          "type": 6
+        },
+        {
+          "id": "7:2215619726888446440",
+          "name": "endTime",
+          "type": 6
+        },
+        {
+          "id": "8:4917216731045211899",
+          "name": "isCompleted",
+          "type": 1
+        },
+        {
+          "id": "9:225836914824217295",
+          "name": "dateKey",
+          "indexId": "5:7321265097565684820",
+          "type": 6,
+          "flags": 8
+        },
+        {
+          "id": "10:7720765987493086546",
+          "name": "note",
+          "type": 9
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "4:1840952058635262933",
+      "lastPropertyId": "20:1900504467579132078",
+      "name": "SkillNode",
+      "properties": [
+        {
+          "id": "1:7270406482964565119",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:1276632701671194790",
+          "name": "nodeId",
+          "indexId": "6:913235105836533222",
+          "type": 9,
+          "flags": 2080
+        },
+        {
+          "id": "3:7888534131913077073",
+          "name": "name",
+          "type": 9
+        },
+        {
+          "id": "4:5002643282505490980",
+          "name": "icon",
+          "type": 9
+        },
+        {
+          "id": "5:3315403281418599128",
+          "name": "parentId",
+          "type": 9
+        },
+        {
+          "id": "6:5529856908948870880",
+          "name": "level",
+          "indexId": "7:4653403065595459634",
+          "type": 6,
+          "flags": 8
+        },
+        {
+          "id": "7:5344845856284258812",
+          "name": "category",
+          "type": 9
+        },
+        {
+          "id": "8:835207939837725868",
+          "name": "isHumanTree",
+          "type": 1
+        },
+        {
+          "id": "9:1912943661494911970",
+          "name": "inPersonalTree",
+          "type": 1
+        },
+        {
+          "id": "10:7148275218029498728",
+          "name": "isCustom",
+          "type": 1
+        },
+        {
+          "id": "11:8237538999627480724",
+          "name": "isLit",
+          "type": 1
+        },
+        {
+          "id": "12:3180919131571769430",
+          "name": "masteryLevel",
+          "indexId": "8:8250994327131560054",
+          "type": 6,
+          "flags": 8
+        },
+        {
+          "id": "13:6692483348357351936",
+          "name": "isTestBased",
+          "type": 1
+        },
+        {
+          "id": "14:5788293000869162128",
+          "name": "testLevel",
+          "indexId": "9:5514589779985149935",
+          "type": 6,
+          "flags": 8
+        },
+        {
+          "id": "15:3606432901773155554",
+          "name": "sortOrder",
+          "indexId": "10:1139688740596235432",
+          "type": 6,
+          "flags": 8
+        },
+        {
+          "id": "16:112827145590366422",
+          "name": "createdAt",
+          "type": 6
+        },
+        {
+          "id": "17:4372502794870836147",
+          "name": "updatedAt",
+          "type": 6
+        },
+        {
+          "id": "18:4927662714412579131",
+          "name": "description",
+          "type": 9
+        },
+        {
+          "id": "19:2164043002360177079",
+          "name": "studyAdvice",
+          "type": 9
+        },
+        {
+          "id": "20:1900504467579132078",
+          "name": "colorValue",
+          "type": 6
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "5:6190612627581672090",
+      "lastPropertyId": "11:4526371989171434262",
+      "name": "UserProfile",
+      "properties": [
+        {
+          "id": "1:2029131898599694395",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:6709336988966737889",
+          "name": "nickname",
+          "type": 9
+        },
+        {
+          "id": "3:6933393586560191323",
+          "name": "avatarPath",
+          "type": 9
+        },
+        {
+          "id": "4:4172283140489623095",
+          "name": "bio",
+          "type": 9
+        },
+        {
+          "id": "5:3624949412445026981",
+          "name": "longTermGoal",
+          "type": 9
+        },
+        {
+          "id": "6:7178999512410547298",
+          "name": "radarJson",
+          "type": 9
+        },
+        {
+          "id": "7:8637140421803088476",
+          "name": "radarSource",
+          "type": 9
+        },
+        {
+          "id": "8:6460946285728750611",
+          "name": "aiEnhanced",
+          "type": 1
+        },
+        {
+          "id": "9:6710905008447237300",
+          "name": "aiComment",
+          "type": 9
+        },
+        {
+          "id": "10:2843088238807099225",
+          "name": "createdAt",
+          "type": 6
+        },
+        {
+          "id": "11:4526371989171434262",
+          "name": "updatedAt",
+          "type": 6
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "6:8458346350841249333",
+      "lastPropertyId": "6:579550979275571225",
+      "name": "TodoItem",
+      "properties": [
+        {
+          "id": "1:8446040311471444515",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:7402907927096565175",
+          "name": "name",
+          "type": 9
+        },
+        {
+          "id": "3:796512461139491954",
+          "name": "content",
+          "type": 9
+        },
+        {
+          "id": "4:3805590420061551588",
+          "name": "done",
+          "type": 1
+        },
+        {
+          "id": "5:8158874438726343225",
+          "name": "targetDate",
+          "type": 6
+        },
+        {
+          "id": "6:579550979275571225",
+          "name": "createdAt",
+          "type": 6
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "6:8458346350841249333",
+  "lastIndexId": "10:1139688740596235432",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [],
+  "retiredRelationUids": [],
+  "version": 1
+}

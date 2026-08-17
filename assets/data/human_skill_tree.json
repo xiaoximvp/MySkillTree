@@ -1,0 +1,751 @@
+[
+  {
+    "nodeId": "1756741c-187d-4bc1-89bb-96f931d67468",
+    "name": "🧠 思维与元认知",
+    "icon": "🧠",
+    "category": "思维与元认知",
+    "children": [
+      {
+        "nodeId": "9b2d82f4-aca9-4afb-bdf2-30310d81fb86",
+        "name": "硬技能",
+        "icon": "psychology",
+        "category": "硬技能",
+        "children": [
+          {
+            "nodeId": "ffb04a45-454e-4234-acc7-4a94fb72e554",
+            "name": "逻辑推理",
+            "icon": "code",
+            "description": "演绎、归纳与识别谬误",
+            "studyAdvice": "练习三段论，熟悉常见逻辑谬误"
+          },
+          {
+            "nodeId": "80e27e3c-0d4f-49e9-ad43-721312f6034b",
+            "name": "批判性思维",
+            "icon": "fact_check",
+            "description": "区分事实与观点，评估证据等级",
+            "studyAdvice": "对信息追问来源与证据强度"
+          },
+          {
+            "nodeId": "244e6c61-d18e-4c69-a36c-002716b46f27",
+            "name": "结构化思维",
+            "icon": "architecture",
+            "description": "金字塔原理与 MECE 分解",
+            "studyAdvice": "用金字塔结构组织复杂问题"
+          },
+          {
+            "nodeId": "cec2a72b-a678-40ef-9862-06d7d26f6a6b",
+            "name": "决策论",
+            "icon": "insights",
+            "description": "决策树、期望值与沉没成本",
+            "studyAdvice": "重大决策列出选项并算期望值"
+          },
+          {
+            "nodeId": "55c9b487-ae53-4ffa-ba66-01f947f7d997",
+            "name": "概率与统计思维",
+            "icon": "calculate",
+            "description": "贝叶斯思维，区分相关与因果",
+            "studyAdvice": "警惕统计陷阱，先问是否因果"
+          },
+          {
+            "nodeId": "20602b01-f8fb-44aa-a066-cf03229468b2",
+            "name": "系统思维",
+            "icon": "smart_toy",
+            "description": "整体观与反馈回路",
+            "studyAdvice": "从系统整体看问题，寻找杠杆点"
+          },
+          {
+            "nodeId": "544bf6d1-db6b-41f6-bdf6-be576ddb4195",
+            "name": "第一性原理",
+            "icon": "emoji_objects",
+            "description": "回归本质，拆解底层假设",
+            "studyAdvice": "追问根本假设，不被表象束缚"
+          }
+        ],
+        "description": "可习得的工具与方法",
+        "studyAdvice": "刻意练习，掌握底层范式"
+      },
+      {
+        "nodeId": "11cd4eda-07b2-4a7b-a668-a55e23ea96fc",
+        "name": "软素养",
+        "icon": "self_improvement",
+        "category": "软素养",
+        "children": [
+          {
+            "nodeId": "3249548b-3172-4b08-931e-d10161ba74ee",
+            "name": "元认知",
+            "icon": "psychology_alt",
+            "description": "反思自己的思考过程",
+            "studyAdvice": "定期复盘自己的决策与学习"
+          },
+          {
+            "nodeId": "6053d252-9fb7-42cd-a0da-be42890aa79e",
+            "name": "专注力控制",
+            "icon": "spa",
+            "description": "深度工作与心流状态",
+            "studyAdvice": "用番茄工作法练习单任务专注"
+          },
+          {
+            "nodeId": "68aeee98-b8de-4c3d-befc-fb8b25cc5ebe",
+            "name": "成长型思维",
+            "icon": "trending_up",
+            "description": "相信能力可以通过努力提升",
+            "studyAdvice": "把失败当作成长的反馈信号"
+          },
+          {
+            "nodeId": "a4280639-cf5e-479f-b866-46adeeb5c930",
+            "name": "抗干扰能力",
+            "icon": "block",
+            "description": "在信息洪流中保持专注",
+            "studyAdvice": "关闭非必要通知，营造无干扰环境"
+          },
+          {
+            "nodeId": "ebab6904-8847-45ea-b0f6-19c51ab04411",
+            "name": "好奇心",
+            "icon": "explore",
+            "description": "主动探索未知领域",
+            "studyAdvice": "保持提问，主动接触陌生知识"
+          }
+        ],
+        "description": "内化的品格与心性",
+        "studyAdvice": "长期修养，融入日常习惯"
+      }
+    ],
+    "description": "一切技能的底层操作系统",
+    "studyAdvice": "先训练逻辑与元认知，再谈其他技能"
+  },
+  {
+    "nodeId": "87f43f5f-341f-4e8e-979d-1db3d689b33a",
+    "name": "💻 科学与技术",
+    "icon": "💻",
+    "category": "科学与技术",
+    "children": [
+      {
+        "nodeId": "c2df006f-5b99-4e49-b2c2-6c22c7d06d2a",
+        "name": "硬技能",
+        "icon": "science",
+        "category": "硬技能",
+        "children": [
+          {
+            "nodeId": "27e2270c-e435-4004-aa4b-a1a729a2e1a2",
+            "name": "数学建模",
+            "icon": "calculate",
+            "description": "用数学语言描述现实问题",
+            "studyAdvice": "从生活问题出发建立简单模型"
+          },
+          {
+            "nodeId": "4bcb8b4b-ad28-468c-ac4b-2d4494215060",
+            "name": "实验设计",
+            "icon": "biotech",
+            "description": "对照实验与变量控制",
+            "studyAdvice": "理解控制变量与对照组的意义"
+          },
+          {
+            "nodeId": "af493582-beb1-48ac-98e8-d6440301f0c6",
+            "name": "编程思维",
+            "icon": "code",
+            "description": "抽象、算法、递归与复用",
+            "studyAdvice": "用伪代码拆解问题，再落地实现"
+          },
+          {
+            "nodeId": "121924a3-17fd-41b5-a7f0-c295d91b0fe6",
+            "name": "数据挖掘",
+            "icon": "insights",
+            "description": "从数据中发现规律",
+            "studyAdvice": "学会清洗数据并做探索性分析"
+          },
+          {
+            "nodeId": "0ecfcd20-06a8-40cd-b108-d91d01e86e1e",
+            "name": "系统设计",
+            "icon": "architecture",
+            "description": "架构设计与工程权衡",
+            "studyAdvice": "理解可扩展与可维护的取舍"
+          },
+          {
+            "nodeId": "1cb66b11-f884-492d-afc4-d28e41db60cc",
+            "name": "工程化思维",
+            "icon": "build",
+            "description": "可维护、可复用的工程习惯",
+            "studyAdvice": "写代码时考虑可读性与测试"
+          },
+          {
+            "nodeId": "8e35e954-5ab5-4f22-92b3-72de754b7b3d",
+            "name": "量化意识",
+            "icon": "trending_up",
+            "description": "用数据说话，用指标衡量",
+            "studyAdvice": "给关键事项定义可量化指标"
+          }
+        ],
+        "description": "可习得的工具与方法",
+        "studyAdvice": "刻意练习，掌握底层范式"
+      },
+      {
+        "nodeId": "90dcff05-7e61-44a3-9956-089154027c25",
+        "name": "软素养",
+        "icon": "self_improvement",
+        "category": "软素养",
+        "children": [
+          {
+            "nodeId": "0a1526b9-5fa8-45c1-a19a-182810e62700",
+            "name": "动手实操",
+            "icon": "handyman",
+            "description": "快速做出原型验证想法",
+            "studyAdvice": "用最小可行原型验证猜想"
+          },
+          {
+            "nodeId": "2ed76e0a-ee11-4779-84e9-0dee55b0e802",
+            "name": "技术品味",
+            "icon": "design_services",
+            "description": "追求优雅与简洁",
+            "studyAdvice": "阅读优秀代码，学习好的设计"
+          },
+          {
+            "nodeId": "0cf45ea2-69f9-4085-bb8f-50409c73ee18",
+            "name": "学习新技术的能力",
+            "icon": "rocket_launch",
+            "description": "快速上手陌生工具",
+            "studyAdvice": "掌握一套高效自学新技术的流程"
+          },
+          {
+            "nodeId": "4d43bddf-83c3-4c2b-8d78-e674f0b39c67",
+            "name": "跨界迁移",
+            "icon": "translate",
+            "description": "把一个领域的方法用到另一个领域",
+            "studyAdvice": "主动联想不同领域的共性模式"
+          }
+        ],
+        "description": "内化的品格与心性",
+        "studyAdvice": "长期修养，融入日常习惯"
+      }
+    ],
+    "description": "改造世界的工具",
+    "studyAdvice": "掌握编程思维与量化意识"
+  },
+  {
+    "nodeId": "a3aef4f1-550a-4ee4-97cc-f746f80a1d50",
+    "name": "🎨 人文与艺术",
+    "icon": "🎨",
+    "category": "人文与艺术",
+    "children": [
+      {
+        "nodeId": "82e3b514-a7da-4499-90dc-18695df80278",
+        "name": "硬技能",
+        "icon": "palette",
+        "category": "硬技能",
+        "children": [
+          {
+            "nodeId": "af6bc9bd-86dc-41c1-a817-bb2284defc08",
+            "name": "写作表达",
+            "icon": "edit_note",
+            "description": "清晰、准确地传递思想",
+            "studyAdvice": "坚持输出，用写作倒逼思考"
+          },
+          {
+            "nodeId": "d7c00f8f-6fb5-41a8-a6a1-5ca2fb93f29e",
+            "name": "公开演讲",
+            "icon": "record_voice_over",
+            "description": "有感染力的当众表达",
+            "studyAdvice": "多练多讲，注意结构与非语言表达"
+          },
+          {
+            "nodeId": "ecd046ba-c691-47b2-b5b3-05c9681b70a6",
+            "name": "外语沟通",
+            "icon": "translate",
+            "description": "跨语言交流与理解",
+            "studyAdvice": "沉浸式输入，勇于开口实践"
+          },
+          {
+            "nodeId": "5a04f8b5-368e-41c9-99e0-6b707f070f6a",
+            "name": "视觉审美",
+            "icon": "palette",
+            "description": "构图、色彩与版式感知",
+            "studyAdvice": "多看优秀作品，建立审美库"
+          },
+          {
+            "nodeId": "769ae17b-3c49-4bb8-b5fd-5b00926658e0",
+            "name": "音乐素养",
+            "icon": "music_note",
+            "description": "节奏、旋律与情绪感知",
+            "studyAdvice": "多听多感受，理解音乐语言"
+          },
+          {
+            "nodeId": "1c78cdb7-5dcd-4773-b150-181a5b0d4abf",
+            "name": "摄影与影像",
+            "icon": "camera",
+            "description": "用镜头捕捉与叙事",
+            "studyAdvice": "掌握构图与光影基础"
+          },
+          {
+            "nodeId": "51aa2690-9576-4bee-a934-cdc5d880b006",
+            "name": "经典研读",
+            "icon": "menu_book",
+            "description": "历史、哲学与文学经典",
+            "studyAdvice": "精读经典，与伟大头脑对话"
+          },
+          {
+            "nodeId": "c98ff7f8-cc84-447d-8b52-96ac51cc227a",
+            "name": "设计思维",
+            "icon": "design_services",
+            "description": "以人为中心解决问题",
+            "studyAdvice": "从用户需求出发迭代方案"
+          }
+        ],
+        "description": "可习得的工具与方法",
+        "studyAdvice": "刻意练习，掌握底层范式"
+      },
+      {
+        "nodeId": "a193856f-7ca9-4e9b-afdc-587b50426684",
+        "name": "软素养",
+        "icon": "self_improvement",
+        "category": "软素养",
+        "children": [
+          {
+            "nodeId": "131550b8-d583-4c12-88d3-5994d9df8858",
+            "name": "审美感知",
+            "icon": "favorite",
+            "description": "发现并欣赏美",
+            "studyAdvice": "留意日常中的美，建立审美敏感"
+          },
+          {
+            "nodeId": "9c866067-8d4b-4349-b87a-3e4144866eee",
+            "name": "共情想象力",
+            "icon": "psychology_alt",
+            "description": "理解他人的感受与处境",
+            "studyAdvice": "主动换位思考，感受他人视角"
+          },
+          {
+            "nodeId": "b75c2db7-8ef0-4f11-8ab2-3bffafb1aad6",
+            "name": "叙事能力",
+            "icon": "theater_comedy",
+            "description": "把经历讲成动人的故事",
+            "studyAdvice": "练习讲故事的结构与节奏"
+          },
+          {
+            "nodeId": "1daa8ef8-489b-4f02-9e05-7ffcba6d51bf",
+            "name": "幽默感",
+            "icon": "emoji_objects",
+            "description": "用轻松化解紧张与连接",
+            "studyAdvice": "观察生活，培养松弛感"
+          }
+        ],
+        "description": "内化的品格与心性",
+        "studyAdvice": "长期修养，融入日常习惯"
+      }
+    ],
+    "description": "灵魂的容器，输出情绪与审美",
+    "studyAdvice": "用写作与审美滋养精神世界"
+  },
+  {
+    "nodeId": "c354c919-5d0f-4b9b-a1e7-a16834268a3c",
+    "name": "🏃 身体与生命科学",
+    "icon": "🏃",
+    "category": "身体与生命科学",
+    "children": [
+      {
+        "nodeId": "90276b6d-bc34-48cd-8fd7-4032c3878b46",
+        "name": "硬技能",
+        "icon": "health_and_safety",
+        "category": "硬技能",
+        "children": [
+          {
+            "nodeId": "8bd8fcc5-821e-4aa1-b219-c413fa390425",
+            "name": "营养学基础",
+            "icon": "restaurant_menu",
+            "description": "吃什么、怎么吃更健康",
+            "studyAdvice": "了解宏量营养素与均衡饮食"
+          },
+          {
+            "nodeId": "52088573-671e-434b-a7df-369e1e41a6ac",
+            "name": "运动与体能",
+            "icon": "fitness_center",
+            "description": "力量、耐力与柔韧训练",
+            "studyAdvice": "建立规律运动习惯，循序渐进"
+          },
+          {
+            "nodeId": "9386aee2-1bbb-49c9-86f2-27ee215cd507",
+            "name": "基础急救",
+            "icon": "monitor_heart",
+            "description": "止血、包扎与心肺复苏",
+            "studyAdvice": "参加急救培训，掌握关键步骤"
+          },
+          {
+            "nodeId": "23a32150-9d77-47d9-a41f-02b6ff36f0b2",
+            "name": "睡眠管理",
+            "icon": "bedtime",
+            "description": "规律作息与高质量睡眠",
+            "studyAdvice": "固定作息，睡前远离屏幕"
+          },
+          {
+            "nodeId": "0025bc0a-3863-467f-9059-be3421cb16cc",
+            "name": "常见病应对",
+            "icon": "healing",
+            "description": "家庭常见病的识别与处理",
+            "studyAdvice": "储备家庭医学常识与常备药"
+          },
+          {
+            "nodeId": "0d07bba3-c5d9-4fec-8fbb-c3707d3cc184",
+            "name": "压力管理",
+            "icon": "spa",
+            "description": "识别并调节身心压力",
+            "studyAdvice": "练习呼吸放松与运动减压"
+          }
+        ],
+        "description": "可习得的工具与方法",
+        "studyAdvice": "刻意练习，掌握底层范式"
+      },
+      {
+        "nodeId": "f4657dff-8991-4ac9-a732-e1bcb7eb4ab7",
+        "name": "软素养",
+        "icon": "self_improvement",
+        "category": "软素养",
+        "children": [
+          {
+            "nodeId": "53020103-25cc-4cbd-8e4a-6e6e4699171f",
+            "name": "本体感知",
+            "icon": "directions_run",
+            "description": "觉察自己的身体状态",
+            "studyAdvice": "运动时关注身体反馈信号"
+          },
+          {
+            "nodeId": "0a17722a-1e05-4d00-ae4e-1efcf7b1b4df",
+            "name": "自律与延迟满足",
+            "icon": "track_changes",
+            "description": "克制即时诱惑，坚持长期目标",
+            "studyAdvice": "从小事练习自控，建立正向反馈"
+          },
+          {
+            "nodeId": "3c9af848-d0e7-42bb-b759-9a4d9c8617f0",
+            "name": "精力管理",
+            "icon": "battery_charging_full",
+            "description": "可持续的工作与休息节奏",
+            "studyAdvice": "劳逸结合，避免透支精力"
+          }
+        ],
+        "description": "内化的品格与心性",
+        "studyAdvice": "长期修养，融入日常习惯"
+      }
+    ],
+    "description": "肉身是灵魂的载体",
+    "studyAdvice": "规律作息与坚持运动是第一优先级"
+  },
+  {
+    "nodeId": "f28b907c-81d9-497b-9759-5b1618df3a3e",
+    "name": "🏦 社会与财富",
+    "icon": "🏦",
+    "category": "社会与财富",
+    "children": [
+      {
+        "nodeId": "77e337f2-815b-4174-9d19-df1fe2343e49",
+        "name": "硬技能",
+        "icon": "account_balance",
+        "category": "硬技能",
+        "children": [
+          {
+            "nodeId": "aa187e06-dfce-42eb-8db3-7cc47c6ffb0a",
+            "name": "财务与会计基础",
+            "icon": "account_balance",
+            "description": "看懂报表与现金流",
+            "studyAdvice": "学习三张报表的核心逻辑"
+          },
+          {
+            "nodeId": "91cf4083-b468-4309-88d5-5eb123c57e7e",
+            "name": "经济规律认知",
+            "icon": "trending_up",
+            "description": "供需、周期与激励",
+            "studyAdvice": "理解价格与激励如何驱动行为"
+          },
+          {
+            "nodeId": "7794483e-5426-4eca-af4c-141b3b4981b2",
+            "name": "法律基础",
+            "icon": "balance",
+            "description": "合同、权益与风险意识",
+            "studyAdvice": "掌握日常合同与权益常识"
+          },
+          {
+            "nodeId": "39f4281a-bb44-4241-aa6d-9869aecf408b",
+            "name": "市场营销",
+            "icon": "campaign",
+            "description": "理解需求与传播",
+            "studyAdvice": "从用户视角思考价值传递"
+          },
+          {
+            "nodeId": "c0319952-96c4-4f3f-b551-b47621b4b8e4",
+            "name": "投资理财",
+            "icon": "savings",
+            "description": "复利、资产配置与风险管理",
+            "studyAdvice": "先学资产配置，再谈收益"
+          },
+          {
+            "nodeId": "b6aca4a5-5d95-497b-acc8-a6cfeb6ce136",
+            "name": "谈判技巧",
+            "icon": "handshake",
+            "description": "寻求双赢的博弈",
+            "studyAdvice": "准备充分，聚焦利益而非立场"
+          },
+          {
+            "nodeId": "32ab02c2-b233-4dee-b473-2136055e6824",
+            "name": "个人品牌",
+            "icon": "star",
+            "description": "长期积累可信赖的价值",
+            "studyAdvice": "持续输出，建立专业口碑"
+          }
+        ],
+        "description": "可习得的工具与方法",
+        "studyAdvice": "刻意练习，掌握底层范式"
+      },
+      {
+        "nodeId": "a5938586-96f0-4840-9bcb-504130b9552c",
+        "name": "软素养",
+        "icon": "self_improvement",
+        "category": "软素养",
+        "children": [
+          {
+            "nodeId": "54fb1564-372b-444f-bd69-bf53a670ee26",
+            "name": "资源整合",
+            "icon": "group",
+            "description": "借力协作成事",
+            "studyAdvice": "盘点可调用的资源，善于连接"
+          },
+          {
+            "nodeId": "f05d8346-6e86-410b-a7ca-51a088b06157",
+            "name": "风险控制",
+            "icon": "gavel",
+            "description": "底线思维与对冲",
+            "studyAdvice": "先想最坏情况，再谈收益"
+          },
+          {
+            "nodeId": "ca8e35da-d9ce-4cbd-8b9c-6c6751d070f7",
+            "name": "商业嗅觉",
+            "icon": "business_center",
+            "description": "发现需求与机会",
+            "studyAdvice": "保持对市场与需求的敏感"
+          },
+          {
+            "nodeId": "ffb40556-ecef-42ac-a314-5e3c78e963ea",
+            "name": "长期主义",
+            "icon": "timeline",
+            "description": "用复利思维做时间的朋友",
+            "studyAdvice": "坚持做有长期价值的事"
+          }
+        ],
+        "description": "内化的品格与心性",
+        "studyAdvice": "长期修养，融入日常习惯"
+      }
+    ],
+    "description": "处理人与资源的关系",
+    "studyAdvice": "看懂财务报表，理解经济规律"
+  },
+  {
+    "nodeId": "3c325c65-5938-41b1-a222-b87fd3bb89f5",
+    "name": "🤝 人际与领导力",
+    "icon": "🤝",
+    "category": "人际与领导力",
+    "children": [
+      {
+        "nodeId": "c29ae31a-be15-4d43-a73f-dac071ec4579",
+        "name": "硬技能",
+        "icon": "group",
+        "category": "硬技能",
+        "children": [
+          {
+            "nodeId": "690137fd-a60a-458f-822b-4bd6431d1d3d",
+            "name": "精准倾听",
+            "icon": "record_voice_over",
+            "description": "听懂话外之意",
+            "studyAdvice": "先听完再回应，复述确认理解"
+          },
+          {
+            "nodeId": "3633c42a-9cfa-4ecf-8032-e5c6bd65d5bd",
+            "name": "非暴力沟通",
+            "icon": "forum",
+            "description": "表达感受与需求",
+            "studyAdvice": "用观察-感受-需求-请求四步表达"
+          },
+          {
+            "nodeId": "670363fc-b187-4b30-bfbb-b25e0ff1df20",
+            "name": "公开汇报",
+            "icon": "campaign",
+            "description": "结构化地向上汇报",
+            "studyAdvice": "结论先行，用数据支撑"
+          },
+          {
+            "nodeId": "15c54b28-04a5-40fc-b93d-091213c75b31",
+            "name": "项目管理",
+            "icon": "track_changes",
+            "description": "目标、进度与风险管理",
+            "studyAdvice": "用清单与里程碑管理任务"
+          },
+          {
+            "nodeId": "745d0d55-4f75-4eb8-9309-bb2357926677",
+            "name": "冲突调解",
+            "icon": "handshake",
+            "description": "化解分歧，寻求共识",
+            "studyAdvice": "聚焦共同目标，分离人与事"
+          },
+          {
+            "nodeId": "9c9c246f-63d8-4d7a-983f-b3bd9ab8d2a3",
+            "name": "教练式指导",
+            "icon": "school",
+            "description": "用提问启发他人",
+            "studyAdvice": "少给答案，多提好问题"
+          },
+          {
+            "nodeId": "76075c13-c04d-4d91-a440-409dda305005",
+            "name": "团队协作",
+            "icon": "group",
+            "description": "分工、信任与协同",
+            "studyAdvice": "明确分工，建立可靠协作机制"
+          }
+        ],
+        "description": "可习得的工具与方法",
+        "studyAdvice": "刻意练习，掌握底层范式"
+      },
+      {
+        "nodeId": "407294a8-94f7-4275-b8aa-93fc9f829f14",
+        "name": "软素养",
+        "icon": "self_improvement",
+        "category": "软素养",
+        "children": [
+          {
+            "nodeId": "8bc77f2c-b636-48c0-b783-46691cb58918",
+            "name": "真诚与信任",
+            "icon": "favorite",
+            "description": "做可靠的人",
+            "studyAdvice": "言行一致，兑现承诺"
+          },
+          {
+            "nodeId": "ee5f3b54-9b0a-4dc6-b381-2e7b321ff5d3",
+            "name": "责任感",
+            "icon": "work",
+            "description": "担当与交付",
+            "studyAdvice": "对自己负责的事负责到底"
+          },
+          {
+            "nodeId": "3d988e4d-a833-4a65-abd9-475328a476e7",
+            "name": "团队凝聚力",
+            "icon": "group",
+            "description": "营造归属感",
+            "studyAdvice": "认可他人贡献，营造安全感"
+          },
+          {
+            "nodeId": "f4c86b76-1a79-4722-a14b-5ff191765ed4",
+            "name": "同理心",
+            "icon": "psychology_alt",
+            "description": "设身处地理解他人",
+            "studyAdvice": "先理解，再被理解"
+          },
+          {
+            "nodeId": "86b67686-b470-4db6-a88f-e3929d4f8ef4",
+            "name": "政治智慧",
+            "icon": "account_balance",
+            "description": "理解权力与利益格局",
+            "studyAdvice": "看清组织中的利益关系"
+          }
+        ],
+        "description": "内化的品格与心性",
+        "studyAdvice": "长期修养，融入日常习惯"
+      }
+    ],
+    "description": "个体与群体的协作艺术",
+    "studyAdvice": "先倾听再表达，建立信任"
+  },
+  {
+    "nodeId": "b7e6a25d-1201-4cf1-9f0b-082d9cf96e99",
+    "name": "🧘 精神与存在",
+    "icon": "🧘",
+    "category": "精神与存在",
+    "children": [
+      {
+        "nodeId": "22e33e52-a596-4d04-9dda-90290624122b",
+        "name": "硬技能",
+        "icon": "spa",
+        "category": "硬技能",
+        "children": [
+          {
+            "nodeId": "bfade0e6-5c4b-4e62-a530-124981c8f601",
+            "name": "冥想与正念",
+            "icon": "spa",
+            "description": "觉察当下，安顿身心",
+            "studyAdvice": "每天留几分钟静坐观察呼吸"
+          },
+          {
+            "nodeId": "7aab7b95-1d4b-404b-bad9-ad2fd9d12fdc",
+            "name": "时间管理",
+            "icon": "timeline",
+            "description": "分清优先级",
+            "studyAdvice": "用四象限区分重要与紧急"
+          },
+          {
+            "nodeId": "5fafb2e9-0368-4add-aeb5-b24429b66550",
+            "name": "目标拆解",
+            "icon": "track_changes",
+            "description": "把大目标拆成可执行步骤",
+            "studyAdvice": "用 OKR 把愿景落到季度与周"
+          },
+          {
+            "nodeId": "3c40fdec-8d0c-44d0-8eec-661dc34b5c97",
+            "name": "自我疗愈",
+            "icon": "healing",
+            "description": "疏导情绪，自我关怀",
+            "studyAdvice": "接纳情绪，建立自我关怀习惯"
+          },
+          {
+            "nodeId": "0740a982-db33-45f2-83ec-a1f530d5a8a5",
+            "name": "习惯养成",
+            "icon": "repeat",
+            "description": "用微习惯积累改变",
+            "studyAdvice": "从小到不可能失败的习惯开始"
+          },
+          {
+            "nodeId": "c94bbb76-911e-4c21-a7d4-c0abd193acd6",
+            "name": "复盘反思",
+            "icon": "insights",
+            "description": "从经验中学习",
+            "studyAdvice": "定期复盘，提炼可复用的经验"
+          }
+        ],
+        "description": "可习得的工具与方法",
+        "studyAdvice": "刻意练习，掌握底层范式"
+      },
+      {
+        "nodeId": "a70c2daa-4be9-4e7d-b621-fb98383ad0c2",
+        "name": "软素养",
+        "icon": "self_improvement",
+        "category": "软素养",
+        "children": [
+          {
+            "nodeId": "c669b4ef-d162-4c0b-b5e7-57ccf12c6409",
+            "name": "价值观排序",
+            "icon": "star",
+            "description": "分清什么更重要",
+            "studyAdvice": "定期澄清自己的核心价值观"
+          },
+          {
+            "nodeId": "53f13a11-34ef-492b-bd2b-f2bd81d62934",
+            "name": "意义感构建",
+            "icon": "emoji_objects",
+            "description": "找到做事的为什么",
+            "studyAdvice": "追问意义，连接更大的目标"
+          },
+          {
+            "nodeId": "a87735f1-2c1c-4986-808b-3a6e62e02b19",
+            "name": "独处能力",
+            "icon": "self_improvement",
+            "description": "与自己安然相处",
+            "studyAdvice": "享受独处，不依赖外界认可"
+          },
+          {
+            "nodeId": "4a94fb36-ab09-4d80-8883-78b1c047e3b5",
+            "name": "面对无常",
+            "icon": "spa",
+            "description": "接纳变化与不确定性",
+            "studyAdvice": "练习放下控制，拥抱变化"
+          }
+        ],
+        "description": "内化的品格与心性",
+        "studyAdvice": "长期修养，融入日常习惯"
+      }
+    ],
+    "description": "回答为什么而活",
+    "studyAdvice": "正念与复盘，找到意义感"
+  }
+]
