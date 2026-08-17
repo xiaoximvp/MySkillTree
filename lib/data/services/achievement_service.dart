@@ -20,14 +20,20 @@ class AchievementService {
     final newly = <Achievement>[];
     if (!_achievementRepo.isAvailable) return newly;
 
-    final litCount = _skillRepo.countLitNodes();
+    final litCount = _skillRepo.countLitNodes(leafOnly: false);
     final completedPomos = _pomoRepo.countCompleted();
     final streak = _calcStreak();
     final chainCount = _countLitChains();
 
     for (final ach in _achievementRepo.getAll()) {
       if (ach.isUnlocked) continue;
-      final current = _currentFor(ach, litCount, completedPomos, streak, chainCount);
+      final current = _currentFor(
+        ach,
+        litCount,
+        completedPomos,
+        streak,
+        chainCount,
+      );
       final unlocked = _achievementRepo.updateProgress(
         ach.achievementId,
         current,

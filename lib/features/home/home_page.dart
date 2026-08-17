@@ -23,21 +23,6 @@ class HomePage extends ConsumerStatefulWidget {
 class _HomePageState extends ConsumerState<HomePage> {
   int _index = 0;
 
-  @override
-  void initState() {
-    super.initState();
-    // 监听数据变化 → 评估成就 → 播放解锁动画
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      _setupAchievementListener();
-    });
-  }
-
-  void _setupAchievementListener() {
-    ref.listen(skillVersionProvider, (prev, next) => _evaluateAchievements());
-    ref.listen(pomodoroVersionProvider, (prev, next) => _evaluateAchievements());
-    ref.listen(dailyLogVersionProvider, (prev, next) => _evaluateAchievements());
-  }
-
   void _evaluateAchievements() {
     if (!mounted) return;
     final newly = AchievementService.instance.evaluateAll();
@@ -54,6 +39,17 @@ class _HomePageState extends ConsumerState<HomePage> {
 
   @override
   Widget build(BuildContext context) {
+    // 监听数据变化 → 评估成就 → 播放解锁动画（必须在 build 内注册）
+    ref.listen(skillVersionProvider, (prev, next) => _evaluateAchievements());
+    ref.listen(
+      pomodoroVersionProvider,
+      (prev, next) => _evaluateAchievements(),
+    );
+    ref.listen(
+      dailyLogVersionProvider,
+      (prev, next) => _evaluateAchievements(),
+    );
+
     final l10n = AppLocalizations.of(context);
     final pages = [
       const SkillTreePage(),

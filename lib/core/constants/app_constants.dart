@@ -3,11 +3,13 @@ library;
 
 /// 应用版本信息（每次迭代更新）
 class AppInfo {
-  static const String version = '0.9.0';
-  static const int buildNumber = 9;
+  static const String version = '1.0.0';
+  static const int buildNumber = 11;
 
   /// 更新日志（简略，展示在设置页版本栏）
   static const List<String> changelog = [
+    '1.0.0 · 首个正式版：双树技能 / 番茄专注 / 成长热力图 / 成就 / 五维雷达+AI / 中英双语 / 离线优先',
+    '0.10.0 · 修复成就系统失效（监听注册位置）；关于页支持 HTML 图片并排（3 图并排 + 网络图片）',
     '0.9.0 · 人类树节点点开展示说明建议；大类可长按借用；修复借用大类后卡片溢出',
     '0.8.0 · 展示骨架增加根节点（默认点亮）；人类知识库所有节点补齐说明与学习建议',
     '0.7.0 · 修复排序交换不生效；展示骨架移到大类页（展示所有大类）；热力图默认定位到最近',

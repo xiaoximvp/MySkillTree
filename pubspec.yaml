@@ -1,7 +1,7 @@
 name: skillforge
 description: "MySkillTree 技能熔炉 - 离线优先的个人技能成长管理APP"
 publish_to: 'none'
-version: 0.9.0+9
+version: 1.0.0+11
 
 environment:
   sdk: ^3.13.0
