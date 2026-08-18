@@ -4,6 +4,18 @@ plugins {
     id("dev.flutter.flutter-gradle-plugin")
 }
 
+import java.util.Properties
+import java.io.FileInputStream
+import com.android.build.api.variant.FilterConfiguration
+import com.android.build.api.variant.impl.VariantOutputImpl
+
+// 读取 android/key.properties 中的签名信息（该文件已被 .gitignore 忽略，密码不会进版本库）
+val keystorePropertiesFile = rootProject.file("key.properties")
+val keystoreProperties = Properties()
+if (keystorePropertiesFile.exists()) {
+    keystoreProperties.load(FileInputStream(keystorePropertiesFile))
+}
+
 android {
     namespace = "com.skillforge.skillforge"
     compileSdk = flutter.compileSdkVersion
@@ -30,11 +42,19 @@ android {
         versionName = flutter.versionName
     }
 
+    signingConfigs {
+        create("release") {
+            keyAlias = keystoreProperties.getProperty("keyAlias", "")
+            keyPassword = keystoreProperties.getProperty("keyPassword", "")
+            storeFile = file(keystoreProperties.getProperty("storeFile", ""))
+            storePassword = keystoreProperties.getProperty("storePassword", "")
+        }
+    }
+
     buildTypes {
         release {
-            // TODO: Add your own signing config for the release build.
-            // Signing with the debug keys for now, so `flutter run --release` works.
-            signingConfig = signingConfigs.getByName("debug")
+            // 使用正式签名（配置见 android/key.properties）
+            signingConfig = signingConfigs.getByName("release")
         }
     }
 }
@@ -51,4 +71,21 @@ dependencies {
 
 flutter {
     source = "../.."
+}
+
+// 自定义 APK 输出文件名（archivesBaseName 在 AGP 8.x 已移除，改用 variant output API）
+androidComponents {
+    onVariants(selector().all()) { variant ->
+        variant.outputs.forEach { output ->
+            val impl = output as VariantOutputImpl
+            val abi = impl.filters
+                .firstOrNull { it.filterType == FilterConfiguration.FilterType.ABI }
+                ?.identifier
+            impl.outputFileName = if (abi != null) {
+                "MySkillTree-$abi-release.apk"
+            } else {
+                "MySkillTree-${variant.name}.apk"
+            }
+        }
+    }
 }

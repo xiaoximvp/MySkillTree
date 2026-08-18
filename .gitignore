@@ -39,6 +39,11 @@ app.*.symbols
 # Obfuscation related
 app.*.map.json
 
+# Signing keys — 切勿提交到版本库（含密钥库与密码文件）
+*.jks
+*.keystore
+*/**/key.properties
+
 # Android Studio will place build artifacts here
 /android/app/debug
 /android/app/profile
